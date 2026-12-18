@@ -2,6 +2,7 @@
 
 Deniakana is a private server for the *Aokana* mobile game client, written in Node.js. The client talks
 to its server over HTTP; this project answers those calls in the format the client expects.
+This project was developed together with [r0neko](https://github.com/r0neko)
 
 It is an early prototype (2021): the request format and the response encryption are
 implemented, but most answers are placeholders, and there are no accounts or database yet.
