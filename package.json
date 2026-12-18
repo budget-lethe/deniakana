@@ -1,0 +1,18 @@
+{
+  "name": "deniakana",
+  "version": "0.0.1",
+  "description": "Deniakana: private server for the Aokana game client's HTTP API.",
+  "main": "index.js",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
